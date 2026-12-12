@@ -1,0 +1,15 @@
+question,expected_answer,source_doc,keywords
+What is machine learning?,The study of algorithms that learn from data and generalize to unseen data,machine_learning.txt,statistical;data
+What is deep learning?,Machine learning using multilayered neural networks,deep_learning.txt,neural;layers
+What is reinforcement learning?,Learning where an agent takes actions to maximize cumulative reward,reinforcement_learning.txt,reward;agent
+What is computer vision?,Methods for acquiring and understanding images and other data,computer_vision.txt,image
+What is natural language processing?,Processing and analyzing human language by computers,natural_language_processing.txt,language
+What is an artificial neural network?,A model made of connected artificial neurons,artificial_neural_network.txt,neuron
+Who coined the term machine learning?,Arthur Samuel,machine_learning.txt,Samuel
+What are the main types of machine learning?,"Supervised, unsupervised and reinforcement learning",machine_learning.txt,supervised;unsupervised
+In what year was AI research founded as an academic discipline?,1956,artificial_intelligence.txt,1956
+What is the Turing test?,A test of whether a machine can exhibit human-like intelligence,artificial_intelligence.txt,Turing
+What does deep refer to in deep learning?,The use of multiple layers in the network,deep_learning.txt,layers
+What is the difference between supervised and unsupervised learning?,Supervised uses labeled data while unsupervised finds patterns in unlabeled data,machine_learning.txt,supervised;unsupervised
+Who won the 2022 FIFA World Cup?,I couldn't find this in the documents.,NONE,
+What is the capital of Australia?,I couldn't find this in the documents.,NONE,
