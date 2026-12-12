@@ -33,9 +33,12 @@ Results are saved in `eval/results.csv` and `eval/experiment_results.csv`.
 
 ## Project structure
 - `src/`: loader, chunker, embedder, generator
-- `eval/`: test set and evaluation scripts
+- `eval/`: test set, evaluation and experiment scripts, results
 - `app.py`: Streamlit chat interface
 - `build_index.py`: builds the FAISS index
+- `download_data.py`: downloads the Wikipedia articles
+- `test_*.py`: small scripts used to test each pipeline stage
+- `report.pdf`: project report
 
 ## Results
 
